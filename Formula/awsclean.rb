@@ -5,21 +5,21 @@
 class Awsclean < Formula
   desc "Clean unused AMIs, unattached EBS volumes, and other stale AWS resources"
   homepage "https://github.com/steffakasid/trivy-project-scanner"
-  version "1.14.4"
+  version "1.14.5"
   license "Apache-2.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/steffakasid/awsclean/releases/download/v1.14.4/awsclean_1.14.4_darwin_amd64.tar.gz"
-      sha256 "220d3707dc6ca71b5953efd95186ce0240b8665e45ea39b11aebbdbe01899cc8"
+      url "https://github.com/steffakasid/awsclean/releases/download/v1.14.5/awsclean_1.14.5_darwin_amd64.tar.gz"
+      sha256 "7b9491821177eca24e10846354f9be7acdd956a99daa503d0587ee46684ad1b1"
 
       def install
         bin.install "awsclean"
       end
     end
     on_arm do
-      url "https://github.com/steffakasid/awsclean/releases/download/v1.14.4/awsclean_1.14.4_darwin_arm64.tar.gz"
-      sha256 "4d04f078fe9e43227fb2d1002d5feac0c32118ffb8f993ad3072640401e38afd"
+      url "https://github.com/steffakasid/awsclean/releases/download/v1.14.5/awsclean_1.14.5_darwin_arm64.tar.gz"
+      sha256 "6977c0f72e67fd7fd2556765444077752b104fc107427340d06dbe3c358a8c2a"
 
       def install
         bin.install "awsclean"
@@ -30,8 +30,8 @@ class Awsclean < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/steffakasid/awsclean/releases/download/v1.14.4/awsclean_1.14.4_linux_amd64.tar.gz"
-        sha256 "16dddda16ca30861cf2783155ec9f08db8910038473a0309ff282292d15952aa"
+        url "https://github.com/steffakasid/awsclean/releases/download/v1.14.5/awsclean_1.14.5_linux_amd64.tar.gz"
+        sha256 "bec3868667844603353324b5232896cbd80fdbfa86551f1744cc4615b6e30e83"
 
         def install
           bin.install "awsclean"
@@ -40,8 +40,8 @@ class Awsclean < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/steffakasid/awsclean/releases/download/v1.14.4/awsclean_1.14.4_linux_arm64.tar.gz"
-        sha256 "b52e2f60946e379dee7c77eb799112680bbd3f69c3c872f3e1eff02b7a221afa"
+        url "https://github.com/steffakasid/awsclean/releases/download/v1.14.5/awsclean_1.14.5_linux_arm64.tar.gz"
+        sha256 "2fa663c22d7b20385ff197ca231ecef2d964caed6453df6f5b8fe08ac2cba718"
 
         def install
           bin.install "awsclean"
