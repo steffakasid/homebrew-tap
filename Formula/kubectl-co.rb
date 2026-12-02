@@ -5,21 +5,21 @@
 class KubectlCo < Formula
   desc "Switch between separate kubeconfig files from kubectl"
   homepage "https://github.com/steffakasid/kubectl-go"
-  version "1.1.4"
+  version "1.1.5"
   license "Apache-2.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/steffakasid/kubectl-co/releases/download/v1.1.4/kubectl-co_1.1.4_darwin_amd64.tar.gz"
-      sha256 "3b99e2c0b07a1a1befe44040d11795f27191ea1cbc1ad037cc9bf71f964531ca"
+      url "https://github.com/steffakasid/kubectl-co/releases/download/v1.1.5/kubectl-co_1.1.5_darwin_amd64.tar.gz"
+      sha256 "288d41779b1200e1f9d463f2df1da842e405ab4280a3cc59d6176812e41743dd"
 
       def install
         bin.install "kubectl-co"
       end
     end
     on_arm do
-      url "https://github.com/steffakasid/kubectl-co/releases/download/v1.1.4/kubectl-co_1.1.4_darwin_arm64.tar.gz"
-      sha256 "126d71a52cd11099d8b7718b988cefb315cc9349226f18afd713dca05ab97b79"
+      url "https://github.com/steffakasid/kubectl-co/releases/download/v1.1.5/kubectl-co_1.1.5_darwin_arm64.tar.gz"
+      sha256 "d6c620d878fa8a943c6a82a8d6c4e17d293f33507fb330853d9f37d98d3dd3d3"
 
       def install
         bin.install "kubectl-co"
@@ -30,8 +30,8 @@ class KubectlCo < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/steffakasid/kubectl-co/releases/download/v1.1.4/kubectl-co_1.1.4_linux_amd64.tar.gz"
-        sha256 "afa7e7805a558f913c8f715ebbfae1c8cd66833a490400b3fdfcf31f26748c31"
+        url "https://github.com/steffakasid/kubectl-co/releases/download/v1.1.5/kubectl-co_1.1.5_linux_amd64.tar.gz"
+        sha256 "8905800825a5247e6e995178597efde68df0bce328f365f9ef8bb59e7a7f3e1f"
 
         def install
           bin.install "kubectl-co"
@@ -40,8 +40,8 @@ class KubectlCo < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/steffakasid/kubectl-co/releases/download/v1.1.4/kubectl-co_1.1.4_linux_arm64.tar.gz"
-        sha256 "ccde90e45b039b1da8015750e4bb11db3b0698785ed9586263b8345b07f56f26"
+        url "https://github.com/steffakasid/kubectl-co/releases/download/v1.1.5/kubectl-co_1.1.5_linux_arm64.tar.gz"
+        sha256 "0aa3674501775d77eb1090f173be4367bc8902d6e1e001f15ec1bcc370fef61e"
 
         def install
           bin.install "kubectl-co"
