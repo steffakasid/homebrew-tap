@@ -5,21 +5,21 @@
 class Dof < Formula
   desc "Manage dotfiles in a bare Git repository"
   homepage "https://github.com/steffakasid/trivy-project-scanner"
-  version "1.6.2"
+  version "1.6.3"
   license "Apache-2.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/steffakasid/dof/releases/download/v1.6.2/dof_1.6.2_darwin_amd64.tar.gz"
-      sha256 "84efa42774904b74a29a7c45f01b78cc27235167d2599baa3d607207a66a06eb"
+      url "https://github.com/steffakasid/dof/releases/download/v1.6.3/dof_1.6.3_darwin_amd64.tar.gz"
+      sha256 "9a5289914d7334cba5b84e6f75c8c66c998309b59fe7e111606f12e7e1f7a009"
 
       def install
         bin.install "dof"
       end
     end
     on_arm do
-      url "https://github.com/steffakasid/dof/releases/download/v1.6.2/dof_1.6.2_darwin_arm64.tar.gz"
-      sha256 "352a9206766644a0017d91e578024b22794748b46ef46753497651d09663bee6"
+      url "https://github.com/steffakasid/dof/releases/download/v1.6.3/dof_1.6.3_darwin_arm64.tar.gz"
+      sha256 "4f41385b1edb086bef6a50eb975aafd55250bf24153e8ffe36f4e67088886b5c"
 
       def install
         bin.install "dof"
@@ -30,8 +30,8 @@ class Dof < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/steffakasid/dof/releases/download/v1.6.2/dof_1.6.2_linux_amd64.tar.gz"
-        sha256 "a1b0a6b5cb004ec0b504ce4d33d4004a8d3e4c69587f9e3f06caab02892feafa"
+        url "https://github.com/steffakasid/dof/releases/download/v1.6.3/dof_1.6.3_linux_amd64.tar.gz"
+        sha256 "854d00339c74f46169dca283c63bb0c26df3fe7b7112c7696ad71728269d7812"
 
         def install
           bin.install "dof"
@@ -40,8 +40,8 @@ class Dof < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/steffakasid/dof/releases/download/v1.6.2/dof_1.6.2_linux_arm64.tar.gz"
-        sha256 "b05861f51de322f00b034c1c8c90dd671ad40207f1da920f4f24c6cc7ed1ccb7"
+        url "https://github.com/steffakasid/dof/releases/download/v1.6.3/dof_1.6.3_linux_arm64.tar.gz"
+        sha256 "017c42010f094708c53bce91338b0e8932c2ad899debbe92b1f0df70b86cb790"
 
         def install
           bin.install "dof"
