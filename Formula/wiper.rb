@@ -5,21 +5,21 @@
 class Wiper < Formula
   desc "Delete configured files and folders by name or pattern"
   homepage "https://github.com/steffakasid/wiper"
-  version "1.1.4"
+  version "1.1.5"
   license "Apache-2.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/steffakasid/wiper/releases/download/v1.1.4/wiper_1.1.4_darwin_amd64.tar.gz"
-      sha256 "66df828a86a85ceb10af4b51805b44c41995074932289077468eb6d8260cc477"
+      url "https://github.com/steffakasid/wiper/releases/download/v1.1.5/wiper_1.1.5_darwin_amd64.tar.gz"
+      sha256 "12b54280b3e577b49cac82d9462ab8731f2c2f893dbd1b918b4167466d0b5f35"
 
       def install
         bin.install "wiper"
       end
     end
     on_arm do
-      url "https://github.com/steffakasid/wiper/releases/download/v1.1.4/wiper_1.1.4_darwin_arm64.tar.gz"
-      sha256 "cac67b5282ac4605d13ab3de978243434cf18af7fe3c9063cceaabf625278661"
+      url "https://github.com/steffakasid/wiper/releases/download/v1.1.5/wiper_1.1.5_darwin_arm64.tar.gz"
+      sha256 "ef27e48fc16ec5f50eff5355c5f3ec39ffea2a423ad6d1e4e67924ce365d987a"
 
       def install
         bin.install "wiper"
@@ -30,8 +30,8 @@ class Wiper < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/steffakasid/wiper/releases/download/v1.1.4/wiper_1.1.4_linux_amd64.tar.gz"
-        sha256 "2c25ebfec3af78eb6968113c2a565bb4116b6bc71020b4ccec9aeae4047f4afd"
+        url "https://github.com/steffakasid/wiper/releases/download/v1.1.5/wiper_1.1.5_linux_amd64.tar.gz"
+        sha256 "75cc84aa89962154797d1d28269338262be677bb58ba016a971f41f4dd0afa34"
 
         def install
           bin.install "wiper"
@@ -40,8 +40,8 @@ class Wiper < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/steffakasid/wiper/releases/download/v1.1.4/wiper_1.1.4_linux_arm64.tar.gz"
-        sha256 "85d77faec2736d7cc151fe07572572f17e86a8a6f75c39195bac6c753d60d780"
+        url "https://github.com/steffakasid/wiper/releases/download/v1.1.5/wiper_1.1.5_linux_arm64.tar.gz"
+        sha256 "01f7781a6e6fc0499cd72898e6ed3347bfc735a26a09af8d092629d81e4aa7cc"
 
         def install
           bin.install "wiper"
