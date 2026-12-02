@@ -5,21 +5,21 @@
 class Hdc < Formula
   desc "Check Helmfile chart dependencies for updates and maintenance status"
   homepage "https://github.com/steffakasid/helmfile-dependency-checker"
-  version "1.1.5"
+  version "1.1.6"
   license "Apache-2.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/steffakasid/helmfile-dependency-checker/releases/download/v1.1.5/hdc_1.1.5_darwin_amd64.tar.gz"
-      sha256 "18385e0b1611376e7a97eb3715f6b9c22dbe1ca9bf1afe7a8a9a44b788963eb1"
+      url "https://github.com/steffakasid/helmfile-dependency-checker/releases/download/v1.1.6/hdc_1.1.6_darwin_amd64.tar.gz"
+      sha256 "143f312a13eaaa1dd6efbe5c935ac9354f596805aaf769c6dcdf680223a501ec"
 
       def install
         bin.install "hdc"
       end
     end
     on_arm do
-      url "https://github.com/steffakasid/helmfile-dependency-checker/releases/download/v1.1.5/hdc_1.1.5_darwin_arm64.tar.gz"
-      sha256 "907291a6e2f44a8f7586c47757694d7e2c7651cdd296a93348cd2c94a47f1b59"
+      url "https://github.com/steffakasid/helmfile-dependency-checker/releases/download/v1.1.6/hdc_1.1.6_darwin_arm64.tar.gz"
+      sha256 "dfd67c6d48cfe7cbcfa0a5215f94f53869eaebec1bafd0bbcbd627bc85c2ab3e"
 
       def install
         bin.install "hdc"
@@ -30,8 +30,8 @@ class Hdc < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/steffakasid/helmfile-dependency-checker/releases/download/v1.1.5/hdc_1.1.5_linux_amd64.tar.gz"
-        sha256 "fdea375c98b632fccde4b3cda67a07e5d5ca38f27ad66dd301663de1477a971e"
+        url "https://github.com/steffakasid/helmfile-dependency-checker/releases/download/v1.1.6/hdc_1.1.6_linux_amd64.tar.gz"
+        sha256 "5ee54a1b63cac4c4b27fa578c1d5bd8649ac9294c0501bc87b43d4bea3868e36"
 
         def install
           bin.install "hdc"
@@ -40,8 +40,8 @@ class Hdc < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/steffakasid/helmfile-dependency-checker/releases/download/v1.1.5/hdc_1.1.5_linux_arm64.tar.gz"
-        sha256 "306d7a911e2a0885cd005a303ca10316fe46d1c75895575a4651d94fd23ee65e"
+        url "https://github.com/steffakasid/helmfile-dependency-checker/releases/download/v1.1.6/hdc_1.1.6_linux_arm64.tar.gz"
+        sha256 "3ec905a52fd6db306877530246370615c1bd9daf20c3566b378b5420a6be3bd3"
 
         def install
           bin.install "hdc"
