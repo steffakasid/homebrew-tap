@@ -5,21 +5,21 @@
 class Govital < Formula
   desc "Check Go dependencies for updates and maintenance activity"
   homepage "https://github.com/steffakasid/govital"
-  version "1.2.3"
+  version "1.2.4"
   license "Apache-2.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/steffakasid/govital/releases/download/v1.2.3/govital_1.2.3_darwin_amd64.tar.gz"
-      sha256 "c7498c9b47900f9eb12cf58197bdbbac35bb3b294c3879ff2937ac888d372a13"
+      url "https://github.com/steffakasid/govital/releases/download/v1.2.4/govital_1.2.4_darwin_amd64.tar.gz"
+      sha256 "1383043bb195e37656fa1811da656fa0b3394e1bd36a25114cdaaf022b765c74"
 
       def install
         bin.install "govital"
       end
     end
     on_arm do
-      url "https://github.com/steffakasid/govital/releases/download/v1.2.3/govital_1.2.3_darwin_arm64.tar.gz"
-      sha256 "07ef039449f19a589acf06bb52b869e3c7f661961d2d1969c13787aec840b34a"
+      url "https://github.com/steffakasid/govital/releases/download/v1.2.4/govital_1.2.4_darwin_arm64.tar.gz"
+      sha256 "952418eb7945ef102aad2c17a51f3095271eacdbd83a7624e51860701833356e"
 
       def install
         bin.install "govital"
@@ -30,8 +30,8 @@ class Govital < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/steffakasid/govital/releases/download/v1.2.3/govital_1.2.3_linux_amd64.tar.gz"
-        sha256 "442483373fc6f0cf6118166258d08e117e865f3a12fb7fca12eda3959b350307"
+        url "https://github.com/steffakasid/govital/releases/download/v1.2.4/govital_1.2.4_linux_amd64.tar.gz"
+        sha256 "45e13a7f5ece428747db47176ecf9b8396acf580fca041f4b996328b02e63873"
 
         def install
           bin.install "govital"
@@ -40,8 +40,8 @@ class Govital < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/steffakasid/govital/releases/download/v1.2.3/govital_1.2.3_linux_arm64.tar.gz"
-        sha256 "2768a8a31511e5aac3abab9ba00f061e2539af97b12b034e75b7df6564fdfe9f"
+        url "https://github.com/steffakasid/govital/releases/download/v1.2.4/govital_1.2.4_linux_arm64.tar.gz"
+        sha256 "fdab4462c7083c59387fdcba9d5a177250467296141a4076073e01b952565c08"
 
         def install
           bin.install "govital"
